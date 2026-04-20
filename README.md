@@ -1,5 +1,7 @@
 # claude-coexist
 
+![claude-coexist](image.png)
+
 A tiny shell tool for running multiple Claude Code accounts side-by-side on macOS and Linux/WSL.
 
 [中文说明 →](README.zh-CN.md)
